@@ -1,0 +1,2 @@
+- 8 november 2024
+- SETEC Immeuble Central Seine 42-52, quai de la Rapée PARIS 12
