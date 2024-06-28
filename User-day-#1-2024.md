@@ -1,3 +1,3 @@
 - 8 november 2024 9h30-17h
 - SETEC Immeuble Central Seine 42-52, quai de la Rapée PARIS 12
-- Detailed program to be announced
+- Features, studies using Persalys, Q&A, ... (Detailed program to be announced)
